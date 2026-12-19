@@ -2,6 +2,8 @@
 
 Portfolio de développeur, mise en page façon profil Behance, avec l'identité visuelle Emrys (couleurs, police Elmont, grain).
 
+**En ligne** : https://roger-ntoko.vercel.app
+
 **Stack** : Next.js 16 (App Router, pages statiques) · TypeScript · Tailwind CSS 4 · lucide-react
 
 ## Démarrage

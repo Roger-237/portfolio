@@ -158,6 +158,23 @@ export const projects: Project[] = [
     cover: "/projets/quizmaster-4k.jpg",
   },
   {
+    slug: "portfolio",
+    title: "Portfolio personnel",
+    category: "web",
+    kind: "Site vitrine",
+    summary:
+      "Ce site : mon portfolio, qui présente mes projets, mon parcours et mes compétences, avec une prise de contact directe par WhatsApp ou e-mail.",
+    description: [
+      "Le site est construit avec Next.js 16, React 19, TypeScript et Tailwind CSS 4. Toutes les pages sont générées à l’avance : elles s’affichent vite, même avec une connexion lente.",
+      "Tout le contenu (profil, projets, distinctions, compétences) se trouve dans un seul fichier : ajouter un projet revient à ajouter quelques lignes. Les captures des applications sont en 4K et chaque page projet a sa propre image d’aperçu pour les partages sur WhatsApp et LinkedIn.",
+      "Le formulaire de contact fonctionne sans serveur : il ouvre le message dans WhatsApp ou dans la messagerie du visiteur. Le site est hébergé sur Vercel et se met à jour automatiquement à chaque envoi sur GitHub.",
+    ],
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel", "SEO"],
+    url: "https://roger-ntoko.vercel.app/",
+    cover: "/projets/portfolio-4k.jpg",
+    year: "2026",
+  },
+  {
     slug: "hotel-gabon",
     title: "Hotel Gabon",
     category: "web",
