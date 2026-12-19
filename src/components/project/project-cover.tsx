@@ -1,11 +1,10 @@
 import Image from "next/image";
-import { Network, ShieldCheck, Globe, Router, type LucideIcon } from "lucide-react";
+import { ShieldCheck, Globe, Router, type LucideIcon } from "lucide-react";
 import type { Project } from "@/content/profile";
 
 const icons: Record<string, LucideIcon> = {
   "siem-cybersecurite": ShieldCheck,
   "vpn-ipsec-pfsense": Router,
-  "reseau-gabon-television": Network,
 };
 
 /**

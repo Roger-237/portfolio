@@ -2,6 +2,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import { LOGO_R_PATH } from "@/components/logo";
 import { profile } from "@/content/profile";
 
 // Image d'aperçu affichée quand on partage le lien (WhatsApp, LinkedIn, Facebook…)
@@ -62,7 +63,11 @@ export default async function OpenGraphImage() {
               </div>
             ))}
           </div>
-          <div style={{ display: "flex", marginTop: 40, fontSize: 40, fontWeight: 500, color: "#121212", letterSpacing: 2 }}>
+          <div style={{ display: "flex", alignItems: "center", marginTop: 40, fontSize: 40, fontWeight: 500, color: "#121212", letterSpacing: 2 }}>
+            <svg width="44" height="44" viewBox="0 0 100 100" style={{ marginRight: 14 }}>
+              <circle cx="50" cy="50" r="43.5" fill="none" stroke="#0a524e" strokeWidth="9" />
+              <path fill="#0a524e" fillRule="evenodd" d={LOGO_R_PATH} />
+            </svg>
             ROGER<span style={{ color: "#ef7133" }}>.</span>
           </div>
         </div>

@@ -223,19 +223,6 @@ export const projects: Project[] = [
     ],
     tags: ["pfSense", "IPsec", "VPN", "Pare-feu"],
   },
-  {
-    slug: "reseau-gabon-television",
-    title: "Réseau Gabon Télévision",
-    category: "reseau",
-    kind: "Infrastructure réseau",
-    summary:
-      "Conception et déploiement d’un réseau complet pour Gabon Télévision : routage inter-VLAN sur switch de niveau 3 et service DHCP.",
-    description: [
-      "Découpage du réseau en VLAN par service, routage inter-VLAN sur un switch de niveau 3 et configuration d’un serveur DHCP pour la distribution automatique des adresses IP.",
-    ],
-    tags: ["VLAN", "Switch niveau 3", "DHCP", "Cisco"],
-    client: "Gabon Télévision",
-  },
 ];
 
 export const awards = [

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { profile } from "@/content/profile";
 import { ContactButton } from "./contact-dialog";
+import { Logo } from "./logo";
 
 export function Wordmark({ className = "" }: { className?: string }) {
   return (
@@ -15,9 +16,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-30 border-b border-line bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-[1920px] items-center justify-between px-5 sm:px-10 xl:px-[75px]">
         <Link href="/" className="flex items-center gap-2.5" aria-label="Accueil">
-          <span className="grid size-8 place-items-center rounded-full bg-brand font-display text-sm font-bold text-white">
-            RN
-          </span>
+          <Logo className="size-8 text-brand" />
           <Wordmark className="text-2xl" />
         </Link>
         <nav className="flex items-center gap-1 text-[15px] font-medium sm:gap-6">
