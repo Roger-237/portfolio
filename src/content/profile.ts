@@ -171,7 +171,7 @@ export const projects: Project[] = [
     ],
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel", "SEO"],
     url: "https://roger-ntoko.vercel.app/",
-    cover: "/projets/portfolio-4k.jpg",
+    cover: "/projets/portfolio-site-4k.jpg",
     year: "2026",
   },
   {
