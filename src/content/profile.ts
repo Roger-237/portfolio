@@ -109,7 +109,7 @@ export const projects: Project[] = [
       "CNX LINK rassemble l’écosystème des partenaires de CNX 4.0 sur une plateforme unique : présentation des services, mise en relation et suivi des collaborations.",
     ],
     tags: ["Plateforme web", "Écosystème partenaires"],
-    url: "https://cnxlink.cnx4-0.com/login",
+    url: "https://pre-cnxlink.vercel.app/",
     cover: "/projets/cnx-link-4k.jpg",
     client: "CNX 4.0",
   },
