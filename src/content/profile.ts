@@ -77,8 +77,8 @@ export const projects: Project[] = [
       "La plateforme respecte le cadre comptable OHADA et intègre des agents IA pour automatiser les tâches répétitives. Elle s’installe comme une application sur mobile et sur ordinateur.",
     ],
     tags: ["ERP", "CRM", "Facturation", "Paie", "OHADA", "Agents IA"],
-    url: "https://cnx4-0.cnx-one.com/",
-    cover: "/projets/cnx-one.jpg",
+    url: "https://cnx-one.com/",
+    cover: "/projets/cnx-one-site.jpg",
     client: "CNX 4.0",
   },
   {
