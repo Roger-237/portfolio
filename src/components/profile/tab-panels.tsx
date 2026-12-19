@@ -11,7 +11,7 @@ export function Journey() {
           {awards.map((a) => (
             <li
               key={a.title}
-              className={`rounded-xl border p-6 ${a.highlight ? "border-accent/40 bg-[#fdf6f1]" : "border-line"}`}
+              className={`reveal rounded-xl border p-6 ${a.highlight ? "border-accent/40 bg-[#fdf6f1]" : "border-line"}`}
             >
               <p className={`text-xs font-bold tracking-[0.12em] uppercase ${a.highlight ? "text-accent" : "text-muted"}`}>
                 {a.year}
@@ -27,7 +27,7 @@ export function Journey() {
         <SectionTitle icon={GraduationCap}>Formation</SectionTitle>
         <ol className="mt-6 grid gap-0 border-l-2 border-sage pl-6">
           {education.map((e) => (
-            <li key={e.school} className="relative pb-8 last:pb-0">
+            <li key={e.school} className="reveal relative pb-8 last:pb-0">
               <span className="absolute top-1.5 -left-[31px] size-3 rounded-full border-2 border-white bg-brand" />
               <p className="text-xs font-bold tracking-[0.12em] text-muted uppercase">{e.years}</p>
               <p className="mt-1 text-[17px] font-semibold">{e.school}</p>
@@ -42,7 +42,7 @@ export function Journey() {
         <SectionTitle icon={Award}>Certifications</SectionTitle>
         <ul className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {certifications.map((c) => (
-            <li key={c.title} className="rounded-xl bg-[#f5f6f1] p-5">
+            <li key={c.title} className="reveal rounded-xl bg-[#f5f6f1] p-5">
               <p className="text-xs font-medium text-muted">{c.date}</p>
               <p className="mt-1 font-semibold">{c.title}</p>
               <p className="text-sm text-brand">{c.issuer}</p>
@@ -59,7 +59,7 @@ export function Skills() {
     <div className="grid gap-12">
       <ul className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {skills.map((s) => (
-          <li key={s.group} className="rounded-xl border border-line p-6">
+          <li key={s.group} className="reveal rounded-xl border border-line p-6">
             <p className="font-display text-xl text-brand">{s.group}</p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {s.items.map((item) => (

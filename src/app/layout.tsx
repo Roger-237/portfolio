@@ -68,6 +68,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="fr" className={`${geistSans.variable} ${elmont.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
+        <div className="progression" aria-hidden="true" />
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

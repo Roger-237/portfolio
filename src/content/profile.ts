@@ -18,7 +18,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/ntoko-roger-laurant-340522373",
   since: 2024,
   bio: [
-    "Je suis Roger, développeur gabonais basé à Libreville et étudiant en génie informatique à l’INPTIC. Je conçois des applications web et mobiles de bout en bout : base de données, API, interface et déploiement.",
+    "Je suis Roger, développeur gabonais basé à Libreville. Je suis actuellement développeur full-stack chez CNX 4.0 et étudiant en génie informatique à l’INPTIC. Je conçois des applications web et mobiles de bout en bout : base de données, API, interface et déploiement.",
     "En 2026, Marga AI, mon assistant de gestion pour commerçants piloté par la voix et WhatsApp, a remporté la 1re place du Challenge Agentic AI by Qhala au Gabon, puis la 2e place de la finale continentale à Nairobi.",
     "Je m’intéresse aussi aux réseaux et à la cybersécurité : routage, VPN, détection d’intrusions. Mon objectif : construire des outils simples, fiables et vraiment utiles au quotidien.",
   ],

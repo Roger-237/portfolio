@@ -54,7 +54,7 @@ export function ClaudeSkills() {
           return (
             <li
               key={item.name}
-              className="group relative overflow-hidden rounded-xl bg-white p-5 ring-1 ring-black/5 transition hover:-translate-y-0.5 hover:shadow-md"
+              className="reveal group relative overflow-hidden rounded-xl bg-white p-5 ring-1 ring-black/5 transition hover:-translate-y-0.5 hover:shadow-md"
             >
               <ClaudeSpark className="absolute -top-6 -right-6 size-20 opacity-[0.07] transition duration-700 group-hover:rotate-45" />
               <span className="relative grid size-11 place-items-center rounded-xl text-white" style={{ background: CLAUDE }}>

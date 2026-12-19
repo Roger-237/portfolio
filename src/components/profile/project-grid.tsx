@@ -24,7 +24,7 @@ export function ProjectGrid() {
       </div>
       <ul className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {visible.map((p, i) => (
-          <li key={p.slug}>
+          <li key={p.slug} className="reveal">
             <Link href={`/projets/${p.slug}`} className="group block">
               <div className="relative">
                 <ProjectThumb

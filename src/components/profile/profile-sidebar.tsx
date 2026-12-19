@@ -14,7 +14,7 @@ export function ProfileSidebar() {
   ];
 
   return (
-    <aside className="relative">
+    <aside className="intro relative">
       <div className="-mt-[72px] size-[120px] overflow-hidden rounded-full border-4 border-white bg-white shadow-[0_6px_24px_rgb(0_0_0/0.14)] ring-1 ring-black/5 sm:-mt-[88px] sm:size-[132px]">
         <Image
           src={profile.avatar}
