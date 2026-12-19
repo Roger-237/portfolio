@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
 import { WhatsAppChat } from "@/components/whatsapp-chat";
 import { profile } from "@/content/profile";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -27,14 +28,26 @@ const description =
 
 export const metadata: Metadata = {
   // Adresse publique : nécessaire pour que les aperçus de liens trouvent l'image
-  metadataBase: new URL(
-    process.env.SITE_URL ??
-      (process.env.VERCEL_PROJECT_PRODUCTION_URL
-        ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-        : "http://localhost:3000"),
-  ),
+  metadataBase: new URL(siteUrl),
   title: { default: title, template: `%s | ${profile.shortName}` },
   description,
+  applicationName: profile.shortName,
+  authors: [{ name: profile.name, url: profile.github }],
+  creator: profile.name,
+  keywords: [
+    "développeur full-stack",
+    "développeur Gabon",
+    "Libreville",
+    "intelligence artificielle",
+    "Next.js",
+    "React",
+    "réseaux",
+    "cybersécurité",
+    profile.name,
+  ],
+  alternates: { canonical: "/" },
+  icons: { apple: "/icons/apple-touch-icon.png" },
+  robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     locale: "fr_FR",

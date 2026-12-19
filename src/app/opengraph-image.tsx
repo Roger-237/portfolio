@@ -11,7 +11,7 @@ export const contentType = "image/png";
 
 export default async function OpenGraphImage() {
   const [avatar, elmontRegular, elmontMedium] = await Promise.all([
-    readFile(join(process.cwd(), "src/assets/og-avatar.jpg"), "base64"),
+    readFile(join(process.cwd(), "public", profile.avatar), "base64"),
     readFile(join(process.cwd(), "src/fonts/elmont-regular.ttf")),
     readFile(join(process.cwd(), "src/fonts/elmont-medium.ttf")),
   ]);

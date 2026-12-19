@@ -21,10 +21,19 @@ export async function generateMetadata({ params }: PageProps<"/projets/[slug]">)
   return {
     title: p.title,
     description: p.summary,
+    alternates: { canonical: `/projets/${p.slug}` },
     openGraph: {
       title: `${p.title} | ${profile.shortName}`,
       description: p.summary,
-      ...(p.cover ? { images: [p.cover] } : {}),
+      // Version légère 1200×630 de la capture (public/projets/partage/) pour les aperçus de liens
+      // (sans capture : l'image d'aperçu générale du site)
+      images: [
+        {
+          url: p.cover ? p.cover.replace("/projets/", "/projets/partage/").replace("-4k", "") : "/opengraph-image",
+          width: 1200,
+          height: 630,
+        },
+      ],
     },
   };
 }

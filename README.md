@@ -16,9 +16,13 @@ npm run build    # vérifie que tout compile
 
 Tout le texte du site est dans [`src/content/profile.ts`](src/content/profile.ts) : profil, bio, projets, distinctions, formation, certifications, compétences. Il suffit de modifier ce fichier.
 
-- **Ajouter un projet** : ajouter une entrée dans `projects`. Pour l'image, placer une capture d'écran dans `public/projets/` et la référencer dans `cover`. Sans `cover`, une couverture est générée aux couleurs de la charte.
+- **Ajouter un projet** : ajouter une entrée dans `projects`. Pour l'image, placer une capture d'écran dans `public/projets/` et la référencer dans `cover` (et sa version 1200×630 du même nom, sans `-4k`, dans `public/projets/partage/`). Sans `cover`, une couverture est générée aux couleurs de la charte.
 - **Texte de la bannière** : `bannerText`. Les `*mots*` entre astérisques s'affichent en orange.
-- **Photo** : `public/roger-costume.jpg` (et `src/assets/og-avatar.jpg` pour l'image d'aperçu des liens partagés).
+- **Images** : tout est dans `public/`
+  - `roger-costume.jpg` : photo de profil (aussi utilisée dans l'image d'aperçu des liens) ;
+  - `projets/*-4k.jpg` : captures des applications ;
+  - `projets/partage/*.jpg` : versions 1200×630 des captures pour les aperçus de liens des pages projet ;
+  - `icons/` : icônes de l'application (écran d'accueil mobile, manifeste).
 
 ## Structure
 
