@@ -6,7 +6,7 @@ export const profile = {
   headline: "Développeur full-stack & IA",
   status: "Étudiant en génie informatique à l’INPTIC",
   location: "Libreville, Gabon",
-  avatar: "/roger-fond-blanc.jpg",
+  avatar: "/roger-costume.jpg",
   // `*mots*` s'affichent en orange
   bannerText:
     "*Simplifier* la complexité,\ntrouver des solutions efficaces et robustes\nest le fondement de mon expertise\npour transformer chaque perturbation\nen *opportunités*",
