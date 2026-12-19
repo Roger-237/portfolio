@@ -18,7 +18,7 @@ Tout le texte du site est dans [`src/content/profile.ts`](src/content/profile.ts
 
 - **Ajouter un projet** : ajouter une entrée dans `projects`. Pour l'image, placer une capture d'écran dans `public/projets/` et la référencer dans `cover`. Sans `cover`, une couverture est générée aux couleurs de la charte.
 - **Texte de la bannière** : `bannerText`. Les `*mots*` entre astérisques s'affichent en orange.
-- **Photo** : `public/roger.jpg` (et `src/assets/og-avatar.jpg` pour l'image d'aperçu des liens partagés).
+- **Photo** : `public/roger-fond-blanc.jpg` (et `src/assets/og-avatar.jpg` pour l'image d'aperçu des liens partagés).
 
 ## Structure
 

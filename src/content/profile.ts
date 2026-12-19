@@ -6,10 +6,10 @@ export const profile = {
   headline: "Développeur full-stack & IA",
   status: "Étudiant en génie informatique à l’INPTIC",
   location: "Libreville, Gabon",
-  avatar: "/roger.jpg",
+  avatar: "/roger-fond-blanc.jpg",
   // `*mots*` s'affichent en orange
   bannerText:
-    "*Simplifier* la complexité,\ntrouver des solutions efficaces et robustes\nest le fondement de mon expertise\npour transformer chaque perturbation\nen *opportunité*",
+    "*Simplifier* la complexité,\ntrouver des solutions efficaces et robustes\nest le fondement de mon expertise\npour transformer chaque perturbation\nen *opportunités*",
   tagline: "Du code utile, pensé pour l’Afrique.",
   phone: "+241 065406978",
   whatsapp: "241062896159",
