@@ -265,6 +265,20 @@ export const skills = [
   { group: "Cybersécurité", items: ["Security Onion", "Suricata", "Zeek", "Wazuh"] },
 ];
 
+export const claudeSkills = {
+  title: "Compétences IA — Claude",
+  intro:
+    "Je travaille au quotidien avec l’écosystème Claude d’Anthropic pour concevoir, coder et connecter des agents IA à de vrais outils.",
+  items: [
+    { name: "Claude Code", icon: "code", detail: "Développement assisté par agent, dans le terminal et l’éditeur." },
+    { name: "Claude Design", icon: "design", detail: "Maquettes, prototypes et interfaces conçus et itérés avec Claude." },
+    { name: "MCP", icon: "mcp", detail: "Model Context Protocol : relier Claude à des outils et des données." },
+    { name: "Connectors", icon: "connectors", detail: "Brancher Claude sur les services existants : documents, agenda, bases…" },
+    { name: "Plugins", icon: "plugins", detail: "Étendre Claude avec des commandes et des comportements sur mesure." },
+    { name: "Skills", icon: "skills", detail: "Savoir-faire réutilisables que Claude charge à la demande." },
+  ],
+} as const;
+
 export const languages = [
   { name: "Français", level: "Avancé" },
   { name: "Anglais", level: "Avancé" },

@@ -1,4 +1,5 @@
 import { Award, GraduationCap, Trophy } from "lucide-react";
+import { ClaudeSkills } from "./claude-skills";
 import { awards, certifications, education, languages, skills } from "@/content/profile";
 
 export function Journey() {
@@ -70,6 +71,7 @@ export function Skills() {
           </li>
         ))}
       </ul>
+      <ClaudeSkills />
       <section>
         <h3 className="text-xs font-bold tracking-[0.12em] text-muted uppercase">Langues</h3>
         <ul className="mt-4 flex flex-wrap gap-3">
