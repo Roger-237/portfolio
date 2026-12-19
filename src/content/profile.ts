@@ -67,6 +67,23 @@ export const projects: Project[] = [
     year: "2026",
   },
   {
+    slug: "stackhealth",
+    title: "StackHealth",
+    category: "web",
+    kind: "Santé numérique",
+    summary:
+      "Portail de santé numérique pour le Gabon : un agent IA écoute, repère l’urgence, donne les premiers conseils et oriente vers un lieu de soins ou une pharmacie.",
+    description: [
+      "Le patient décrit ce qui lui arrive. L’agent vérifie d’abord les signes d’urgence, puis pose les questions utiles une par une : pour qui, l’âge, la température, depuis quand. Ses conseils s’appuient sur des fiches relues (OMS, programmes nationaux) : premiers gestes et signes qui doivent faire consulter, jamais de diagnostic ni de dose.",
+      "Les pharmacies reliées tiennent leurs stocks et leurs prix à jour. L’agent reconnaît les noms de marque courants au Gabon, indique les pharmacies ouvertes qui ont le médicament près de chez soi avec le prix en FCFA, et prévient sur WhatsApp ou Telegram quand un produit en rupture revient en stock.",
+      "Chaque patient a un dossier médical unique qui le suit d’un hôpital à l’autre. Il voit qui l’a consulté grâce à un journal des accès infalsifiable, peut retirer un accès à tout moment, et reçoit ses ordonnances signées avec un code de retrait.",
+    ],
+    tags: ["IA agentique", "Santé", "Dossier médical", "Pharmacies", "WhatsApp"],
+    url: "https://stack-health-seven.vercel.app/",
+    cover: "/projets/stackhealth-4k.jpg",
+    year: "2026",
+  },
+  {
     slug: "cnx-one",
     title: "CNX-One",
     category: "web",
