@@ -20,7 +20,7 @@ const elmont = localFont({
   ],
 });
 
-const title = `${profile.name} — ${profile.headline} à Libreville`;
+const title = `${profile.name} | ${profile.headline} à Libreville`;
 const description =
   "Développeur full-stack et étudiant en génie informatique à Libreville, Gabon. Lauréat du Challenge Agentic AI by Qhala 2026 avec Marga AI. Applications web, mobile, IA, réseaux et cybersécurité.";
 
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
         ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
         : "http://localhost:3000"),
   ),
-  title: { default: title, template: `%s — ${profile.shortName}` },
+  title: { default: title, template: `%s | ${profile.shortName}` },
   description,
   openGraph: {
     type: "website",

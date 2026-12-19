@@ -46,7 +46,7 @@ export function ProfileSidebar() {
         <Trophy className="mt-0.5 size-5 shrink-0 text-accent" />
         <span>
           <span className="font-semibold">1er au Gabon, 2e en Afrique</span>
-          <span className="block text-muted">Challenge Agentic AI by Qhala 2026 — Marga AI</span>
+          <span className="block text-muted">Challenge Agentic AI by Qhala 2026 avec Marga AI</span>
         </span>
       </a>
 

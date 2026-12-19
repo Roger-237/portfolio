@@ -77,7 +77,7 @@ export function Skills() {
         <ul className="mt-4 flex flex-wrap gap-3">
           {languages.map((l) => (
             <li key={l.name} className="rounded-full border border-line px-5 py-2">
-              <span className="font-semibold">{l.name}</span> <span className="text-muted">— {l.level}</span>
+              <span className="font-semibold">{l.name}</span> <span className="text-muted">{l.level}</span>
             </li>
           ))}
         </ul>

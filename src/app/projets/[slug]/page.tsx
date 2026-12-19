@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/projets/[slug]">)
     title: p.title,
     description: p.summary,
     openGraph: {
-      title: `${p.title} — ${profile.shortName}`,
+      title: `${p.title} | ${profile.shortName}`,
       description: p.summary,
       ...(p.cover ? { images: [p.cover] } : {}),
     },
@@ -77,7 +77,7 @@ export default async function ProjectPage({ params }: PageProps<"/projets/[slug]
           <div className="@container grain relative overflow-hidden bg-[linear-gradient(160deg,#eef2f0_0%,#dfe7e3_100%)] px-[5%] pt-[5%] pb-[6%] sm:rounded-2xl">
             <BrowserFrame
               src={project.cover}
-              alt={`${project.title} — page d’accueil`}
+              alt={`Page d’accueil de ${project.title}`}
               url={project.url}
               priority
               quality={90}

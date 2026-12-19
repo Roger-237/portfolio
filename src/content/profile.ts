@@ -4,7 +4,7 @@ export const profile = {
   name: "Ntoko Roger Laurant",
   shortName: "Roger Ntoko",
   headline: "Développeur full-stack & IA",
-  status: "Étudiant en génie informatique — INPTIC",
+  status: "Étudiant en génie informatique à l’INPTIC",
   location: "Libreville, Gabon",
   avatar: "/roger.jpg",
   // `*mots*` s'affichent en orange
@@ -62,7 +62,7 @@ export const projects: Project[] = [
     tags: ["IA agentique", "WhatsApp", "Commande vocale", "Gestion de stock"],
     url: "https://marga.yassinedigitech.com/",
     cover: "/projets/marga-4k.jpg",
-    award: "1er au Gabon · 2e en Afrique — Agentic AI by Qhala",
+    award: "1er au Gabon et 2e en Afrique au Challenge Agentic AI by Qhala",
     year: "2026",
   },
   {
@@ -206,26 +206,26 @@ export const projects: Project[] = [
 export const awards = [
   {
     year: "2026",
-    title: "Challenge Agentic AI by Qhala — Gabon",
+    title: "Challenge Agentic AI by Qhala (Gabon)",
     detail:
       "Lauréat, 1re place du challenge national organisé avec le Centre gabonais de l’innovation (CGI), avec le projet Marga AI.",
     highlight: true,
   },
   {
     year: "2026",
-    title: "Challenge Agentic AI by Qhala — Afrique",
+    title: "Challenge Agentic AI by Qhala (Afrique)",
     detail:
-      "2e place de la finale continentale à Nairobi (Kenya), organisée par Qhala en partenariat avec la Fondation Gates (16 – 20 novembre 2026).",
+      "2e place de la finale continentale à Nairobi (Kenya), organisée par Qhala en partenariat avec la Fondation Gates (du 16 au 20 novembre 2026).",
     highlight: true,
   },
   { year: "2026", title: "Concours de l’Artisan 2026", detail: "Lauréat du Concours de l’Artisan 2026." },
   {
-    year: "2024 – 2025",
+    year: "2024 à 2025",
     title: "Concours IA & Robotique",
     detail: "Participation au concours organisé par Gabtrotter : conception d’une poubelle intelligente.",
   },
   {
-    year: "2024 – 2025",
+    year: "2024 à 2025",
     title: "DevFest Libreville",
     detail: "Présentation du projet de poubelle intelligente au DevFest, organisé par l’ANINF.",
   },
@@ -233,14 +233,14 @@ export const awards = [
 
 export const education = [
   {
-    years: "2024 – 2028",
+    years: "2024 à 2028",
     school: "Institut National de la Poste, des Technologies de l’Information et de la Télécommunication (INPTIC)",
-    degree: "Licence professionnelle — en cours",
+    degree: "Licence professionnelle (en cours)",
     detail:
       "2e année, préparation du DTS (Diplôme de Technicien Supérieur). Algorithmique, programmation, maintenance informatique.",
   },
   {
-    years: "2023 – 2024",
+    years: "2023 à 2024",
     school: "Lycée Bilingue de Buea, Cameroun",
     degree: "Baccalauréat, série TI (scientifique)",
     detail: "Une base solide en logique mathématique et en résolution de problèmes.",
@@ -248,8 +248,8 @@ export const education = [
 ];
 
 export const certifications = [
-  { date: "2025", title: "CCNA 1 — Introduction aux réseaux", issuer: "Cisco" },
-  { date: "2025", title: "CCNA 2 — Commutation, routage et sans fil", issuer: "Cisco" },
+  { date: "2025", title: "CCNA 1 : Introduction aux réseaux", issuer: "Cisco" },
+  { date: "2025", title: "CCNA 2 : Commutation, routage et sans fil", issuer: "Cisco" },
   { date: "2025", title: "Cybersecurity 1", issuer: "Cisco" },
   { date: "Juillet 2025", title: "Introduction à la cybersécurité", issuer: "Cisco · INPTIC" },
   { date: "Décembre 2025", title: "IA et robotique", issuer: "Centre Culturel Américain de Glass" },
@@ -266,7 +266,7 @@ export const skills = [
 ];
 
 export const claudeSkills = {
-  title: "Compétences IA — Claude",
+  title: "Compétences IA Claude",
   intro:
     "Je travaille au quotidien avec l’écosystème Claude d’Anthropic pour concevoir, coder et connecter des agents IA à de vrais outils.",
   items: [
