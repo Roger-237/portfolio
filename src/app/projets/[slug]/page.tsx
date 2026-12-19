@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Trophy } from "lucide-react";
 import { categories, profile, projects } from "@/content/profile";
 import { hostname } from "@/lib/utils";
 import { ProjectCover } from "@/components/project/project-cover";
-import { BrowserFrame, PhoneFrame, ProjectThumb } from "@/components/project/device-frames";
+import { BrowserFrame, ProjectThumb } from "@/components/project/device-frames";
 import { ContactButton } from "@/components/contact-dialog";
 
 export const dynamicParams = false;
@@ -140,30 +140,6 @@ export default async function ProjectPage({ params }: PageProps<"/projets/[slug]
           </div>
         </aside>
       </section>
-
-      {/* Version mobile */}
-      {project.mobile && (
-        <section className="mx-auto mt-20 max-w-[1400px] sm:px-10">
-          <div className="grid items-center gap-10 overflow-hidden bg-ink px-6 py-12 text-white sm:rounded-2xl sm:px-14 md:grid-cols-2 lg:py-16">
-            <div>
-              <p className="text-xs font-bold tracking-[0.14em] text-accent uppercase">Version mobile</p>
-              <h2 className="mt-3 font-display text-3xl sm:text-4xl">{project.title} sur smartphone</h2>
-              <p className="mt-4 max-w-md leading-relaxed text-white/70">
-                Le site s’adapte aux petits écrans : la même interface, réorganisée pour une utilisation au doigt.
-              </p>
-            </div>
-            <div className="flex justify-center">
-              <PhoneFrame
-                src={project.mobile}
-                alt={`${project.title} sur mobile`}
-                quality={90}
-                sizes="(min-width: 768px) 300px, 62vw"
-                className="w-[min(300px,62vw)]"
-              />
-            </div>
-          </div>
-        </section>
-      )}
 
       {/* Appel à l'action */}
       <section className="mx-auto mt-20 flex max-w-[1400px] flex-col items-center gap-4 px-5 text-center sm:px-10">

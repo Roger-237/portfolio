@@ -40,30 +40,7 @@ export function BrowserFrame({
   );
 }
 
-/** Téléphone affichant la capture mobile. */
-export function PhoneFrame({
-  src,
-  alt,
-  sizes,
-  quality,
-  className = "",
-}: {
-  src: string;
-  alt: string;
-  sizes: string;
-  quality?: number;
-  className?: string;
-}) {
-  return (
-    <div className={`rounded-[18%/8.5%] bg-ink p-[4.5%] shadow-[0_18px_40px_-10px_rgb(0_0_0/0.45)] ${className}`}>
-      <div className="relative aspect-[1290/2796] overflow-hidden rounded-[14%/6.5%] bg-white">
-        <Image src={src} alt={alt} fill quality={quality} sizes={sizes} className="object-cover object-top" />
-      </div>
-    </div>
-  );
-}
-
-/** Vignette d'un projet : navigateur + téléphone sur fond doux, ou couverture générée. */
+/** Vignette d'un projet : capture dans une fenêtre de navigateur sur fond doux, ou couverture générée. */
 export function ProjectThumb({
   project,
   priority,
@@ -83,17 +60,9 @@ export function ProjectThumb({
   }
   return (
     <div className="@container relative aspect-[404/316] overflow-hidden rounded-[6px] bg-[linear-gradient(160deg,#eef2f0_0%,#e3eae6_100%)]">
-      <div className="absolute top-1/2 left-[6%] w-[80%] -translate-y-1/2 transition duration-500 group-hover:-translate-y-[52%]">
+      <div className="absolute top-1/2 left-1/2 w-[86%] -translate-x-1/2 -translate-y-1/2 transition duration-500 group-hover:-translate-y-[52%]">
         <BrowserFrame src={project.cover} alt={project.title} url={project.url} sizes={sizes} priority={priority} />
       </div>
-      {project.mobile && (
-        <PhoneFrame
-          src={project.mobile}
-          alt={`${project.title} sur mobile`}
-          sizes="200px"
-          className="absolute right-[5%] bottom-[7%] w-[20%] transition duration-500 group-hover:-translate-y-[3%]"
-        />
-      )}
     </div>
   );
 }

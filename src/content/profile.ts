@@ -41,8 +41,6 @@ export type Project = {
   url?: string;
   /** Capture d'écran 4K (3840×2160) dans /public/projets ; sans image, une couverture est générée. */
   cover?: string;
-  /** Capture de la version mobile (1290×2796). */
-  mobile?: string;
   award?: string;
   client?: string;
   year?: string;
@@ -64,7 +62,6 @@ export const projects: Project[] = [
     tags: ["IA agentique", "WhatsApp", "Commande vocale", "Gestion de stock"],
     url: "https://marga.yassinedigitech.com/",
     cover: "/projets/marga-4k.jpg",
-    mobile: "/projets/marga-mobile.jpg",
     award: "1er au Gabon · 2e en Afrique — Agentic AI by Qhala",
     year: "2026",
   },
@@ -82,7 +79,6 @@ export const projects: Project[] = [
     tags: ["ERP", "CRM", "Facturation", "Paie", "OHADA", "Agents IA"],
     url: "https://cnx-one.com/",
     cover: "/projets/cnx-one-4k.jpg",
-    mobile: "/projets/cnx-one-mobile.jpg",
     client: "CNX 4.0",
   },
   {
@@ -97,7 +93,6 @@ export const projects: Project[] = [
     tags: ["Plateforme web", "Écosystème partenaires"],
     url: "https://cnxlink.cnx4-0.com/login",
     cover: "/projets/cnx-link-4k.jpg",
-    mobile: "/projets/cnx-link-mobile.jpg",
     client: "CNX 4.0",
   },
   {
@@ -114,7 +109,6 @@ export const projects: Project[] = [
     tags: ["Site institutionnel", "Démarches en ligne", "Actualités"],
     url: "https://ville-monada.vercel.app/",
     cover: "/projets/moanda-4k.jpg",
-    mobile: "/projets/moanda-mobile.jpg",
     client: "Commune de Moanda",
   },
   {
@@ -130,7 +124,6 @@ export const projects: Project[] = [
     tags: ["Réservation", "Catalogue", "Comptes clients"],
     url: "https://ride-wave-two.vercel.app/",
     cover: "/projets/ridewave-4k.jpg",
-    mobile: "/projets/ridewave-mobile.jpg",
   },
   {
     slug: "quizmaster",
@@ -145,7 +138,6 @@ export const projects: Project[] = [
     tags: ["Quiz", "Classement", "Comptes joueurs"],
     url: "https://projet-programmation-web.vercel.app/",
     cover: "/projets/quizmaster-4k.jpg",
-    mobile: "/projets/quizmaster-mobile.jpg",
   },
   {
     slug: "hotel-gabon",
