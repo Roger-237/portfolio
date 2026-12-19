@@ -1,15 +1,16 @@
 import Image from "next/image";
-import { Info, GraduationCap, Globe, MessageCircle, Phone, Trophy } from "lucide-react";
+import { Info, GraduationCap, Globe, Phone, Trophy } from "lucide-react";
 import { awards, certifications, profile, projects } from "@/content/profile";
 import { whatsappLink } from "@/lib/utils";
 import { ContactButton } from "@/components/contact-dialog";
+import { GitHubIcon, LinkedInIcon, WhatsAppIcon } from "@/components/brand-icons";
 import { ShareButton } from "./share-button";
 
 export function ProfileSidebar() {
   const socials = [
-    { label: "GitHub", href: profile.github },
-    { label: "LinkedIn", href: profile.linkedin },
-    { label: "WhatsApp", href: whatsappLink(profile.whatsapp) },
+    { label: "GitHub", href: profile.github, Icon: GitHubIcon, color: "#181717" },
+    { label: "LinkedIn", href: profile.linkedin, Icon: LinkedInIcon, color: "#0a66c2" },
+    { label: "WhatsApp", href: whatsappLink(profile.whatsapp), Icon: WhatsAppIcon, color: "#25d366" },
   ];
 
   return (
@@ -58,7 +59,7 @@ export function ProfileSidebar() {
           rel="noopener noreferrer"
           className="flex h-[50px] items-center justify-center gap-2 rounded-full border border-line bg-[#f2f5f4] text-[18px] font-semibold text-brand transition hover:bg-sage/50"
         >
-          <MessageCircle className="size-5" /> WhatsApp
+          <WhatsAppIcon className="size-5 text-[#25d366]" /> WhatsApp
         </a>
         <ShareButton className="flex h-[50px] items-center justify-center gap-2 rounded-full border border-line text-[18px] font-semibold transition hover:bg-black/[0.03]" />
       </div>
@@ -89,8 +90,9 @@ export function ProfileSidebar() {
                 href={s.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block rounded-full border border-line px-4 py-1.5 text-sm font-medium hover:border-brand hover:text-brand"
+                className="inline-flex items-center gap-2 rounded-full border border-line py-1.5 pr-4 pl-3 text-sm font-medium transition hover:border-ink"
               >
+                <s.Icon className="size-4" style={{ color: s.color }} />
                 {s.label}
               </a>
             </li>

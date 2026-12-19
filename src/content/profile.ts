@@ -8,7 +8,8 @@ export const profile = {
   location: "Libreville, Gabon",
   avatar: "/roger.jpg",
   // `*mots*` s'affichent en orange
-  bannerText: "Je transforme les idées\nen *applications*\nqui servent vraiment",
+  bannerText:
+    "*Simplifier* la complexité,\ntrouver des solutions efficaces et robustes\nest le fondement de mon expertise\npour transformer chaque perturbation\nen *opportunité*",
   tagline: "Du code utile, pensé pour l’Afrique.",
   phone: "+241 065406978",
   whatsapp: "241062896159",

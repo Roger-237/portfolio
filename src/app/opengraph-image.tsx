@@ -31,7 +31,7 @@ export default async function OpenGraphImage() {
           background: "linear-gradient(100deg, #0a524e 0%, #2f7a6e 34%, #c9d6cf 66%, #efe9e3 100%)",
         }}
       >
-        <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", width: 440 }}>
+        <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", width: 400 }}>
           <img
             alt=""
             src={`data:image/jpeg;base64,${avatar}`}
@@ -45,7 +45,7 @@ export default async function OpenGraphImage() {
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end" }}>
-          <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", fontSize: 56, lineHeight: 1.1, color: "#0a524e" }}>
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", fontSize: 31, lineHeight: 1.25, color: "#0a524e" }}>
             {lines.map((line, i) => (
               <div key={i} style={{ display: "flex" }}>
                 {line.split(/(\*[^*]+\*)/g).filter(Boolean).map((part, j) =>

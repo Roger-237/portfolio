@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import localFont from "next/font/local";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
+import { WhatsAppChat } from "@/components/whatsapp-chat";
 import { profile } from "@/content/profile";
 import "./globals.css";
 
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
+        <WhatsAppChat />
       </body>
     </html>
   );

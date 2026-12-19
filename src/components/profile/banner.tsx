@@ -13,10 +13,10 @@ export function Highlighted({ line }: { line: string }) {
 
 export function Banner({ text }: { text: string }) {
   return (
-    <div className="grain relative h-[200px] overflow-hidden bg-[linear-gradient(100deg,#0a524e_0%,#2f7a6e_30%,#c9d6cf_62%,#efe9e3_100%)] sm:h-[275px]">
+    <div className="grain relative min-h-[220px] overflow-hidden bg-[linear-gradient(100deg,#0a524e_0%,#2f7a6e_20%,#c9d6cf_44%,#efe9e3_100%)] sm:min-h-[300px]">
       <CodeMotif />
-      <div className="mx-auto flex h-full max-w-[1920px] items-center justify-end px-5 sm:px-10 lg:pr-[14%]">
-        <p className="text-right font-display text-[26px] leading-[1.08] font-light text-brand sm:text-[44px] lg:text-[58px]">
+      <div className="mx-auto flex min-h-[inherit] max-w-[1920px] items-center justify-end px-5 py-8 sm:px-10 lg:pr-[12%]">
+        <p className="max-w-[min(100%,860px)] text-right font-display text-[20px] leading-[1.18] font-light text-brand sm:text-[32px] lg:text-[42px]">
           {text.split("\n").map((line, i) => (
             <span key={i} className="block">
               <Highlighted line={line} />
